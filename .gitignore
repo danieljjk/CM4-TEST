@@ -1,0 +1,35 @@
+# Build
+workspace/build/
+
+# Release
+workspace/release/
+
+# Deploy
+workspace/deploy/
+
+# Certificate
+workspace/cert/
+
+# Log
+workspace/log/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+
+# Build
+*.o
+*.obj
+*.a
+*.so
+
+# Executable
+cm4_gateway
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
