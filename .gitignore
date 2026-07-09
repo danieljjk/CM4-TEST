@@ -1,17 +1,5 @@
-# Build
-workspace/build/
-
-# Release
-workspace/release/
-
-# Deploy
-workspace/deploy/
-
-# Certificate
-workspace/cert/
-
-# Log
-workspace/log/
+# workspace
+workspace/
 
 # CMake
 CMakeCache.txt
