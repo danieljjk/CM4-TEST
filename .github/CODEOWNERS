@@ -1,0 +1,27 @@
+# CODEOWNERS — ATG-T120-CM4
+#
+# 이 파일에 등록된 소유자는 해당 경로에 PR이 열릴 때 자동으로 리뷰어로 지정됩니다.
+# 외주업체는 outsource/ 브랜치에서 작업하며, develop 이상으로 머지하려면
+# 아래 내부 담당자의 승인이 필수입니다.
+
+# ── 전체 기본 소유자 (모든 파일) ───────────────────────────────────────────
+* @YoungSaengKim
+
+# ── 설계 문서 / ICD ───────────────────────────────────────────────────────
+# 인터페이스 정의 문서는 내부 담당자만 수정 가능
+/docs/                  @YoungSaengKim
+/docs/ICD/              @YoungSaengKim
+
+# ── GitHub 설정 파일 ─────────────────────────────────────────────────────
+# 브랜치 보호, PR 템플릿, CI 등은 내부 담당자만 수정
+/.github/               @YoungSaengKim
+
+# ── 외주 핵심 산출물 경로 ────────────────────────────────────────────────
+# CM4 Linux SW 소스: 외주 작업 후 내부 리뷰 필수
+/src/                   @YoungSaengKim
+/tests/                 @YoungSaengKim
+/scripts/               @YoungSaengKim
+
+# ── 빌드/배포 설정 ───────────────────────────────────────────────────────
+Makefile                @YoungSaengKim
+CMakeLists.txt          @YoungSaengKim
